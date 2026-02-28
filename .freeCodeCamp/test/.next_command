@@ -82,3 +82,6 @@ chmod +x queries.sh
 ./insert_data.sh
 ./queries.sh
 ./queries.sh
+pg_dump -cC --inserts -U freecodecamp worldcup > worldcup.sql
+git init
+git add .
